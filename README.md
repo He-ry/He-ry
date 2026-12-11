@@ -13,7 +13,6 @@
 - 🌱 Exploring LLMs, RAG, AI Agents, and local AI applications.
 - 💬 Feel free to connect and discuss backend development, search technology, or AI.
 
-    </td>
     <td width="40%" align="center">
 
 <br/><br/><br/>
