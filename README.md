@@ -47,3 +47,5 @@
 ---
 
 > "Keep learning, keep building, and keep exploring."
+
+[![He-ry's GitHub stats](https://gitshine.com/card/He-ry)](https://gitshine.com/stats/He-ry)
