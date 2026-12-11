@@ -1,45 +1,52 @@
-<table border="0">
+ <table border="0">
   <tr>
-    <td>
+    <td width="60%">
 
 ## 👋 Hi
 
-> A passionate developer who loves Java and is learning full-stack step by step.
+> Java Backend Developer | Search & Recommendation Engineer
 
-- 🔭 Currently working on Spring Boot, Docker, Vue  
-- 🌱 Exploring new tech: Spring Cloud, Elasticsearch, kafka  
-- 💬 Ask me about Java, backend development, or anything you're curious about  
-- 📫 I'm always open to collaboration and learning
+- 🔭 Working on intelligent search & recommendation systems with Java and Python.
+- 💻 Experienced in Spring Boot, Elasticsearch, Redis, MySQL, and Kafka.
+- ☸️ Working with Docker, Kubernetes, and Linux in distributed environments.
+- 🔍 Interested in search relevance optimization, vector search, and recommendation systems.
+- 🌱 Exploring LLMs, RAG, AI Agents, and local AI applications.
+- 💬 Feel free to connect and discuss backend development, search technology, or AI.
 
     </td>
-    <td>
+    <td width="40%" align="center">
 
-<br/><br/> <br/><br/> 
+<br/><br/><br/>
 <img src="https://ghfast.top/https://raw.githubusercontent.com/He-ry/He-ry/main/gif/keyword.gif" width="360" />
 
+    </td>
   </tr>
 </table>
 
+---
 
+## ⚙️ Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,mysql,redis,elasticsearch,kafka,vue,maven,linux,docker,kubernetes,git,vim,nginx"/>
+</p>
+
+<p align="center">
+  <a href="https://blog.csdn.net/qq_52227892">
+    <img src="https://img.shields.io/badge/CSDN_Page_Views-112K-E65A65.svg" alt="CSDN Page Views" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=He-ry&abbreviated=true&color=red" alt="Profile Views" />
+  <a href="https://github.com/He-ry">
+    <img src="https://img.shields.io/badge/GitHub-Hery-black?logo=github" alt="GitHub" />
+  </a>
+  <a href="https://blog.csdn.net/qq_52227892">
+    <img src="https://img.shields.io/badge/CSDN-原首-red" alt="CSDN" />
+  </a>
+  <a href="mailto:508816739@qq.com">
+    <img src="https://img.shields.io/badge/Email-508816739%40qq.com-0A74DA?logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## ⚙️ Skill
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,mysql,redis,elasticsearch,vue,anaconda,maven,linux,docker,git,vim,nginx"/>
-</p>
-<p align="center">
-<a href="https://blog.csdn.net/qq_52227892">
-    <img src="https://img.shields.io/badge/CSDN Page View-112K-E65A65.svg" alt="" title="原首的csdn" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=He-ry&abbreviated=true&color=red" />
-<a href="https://github.com/He-ry"><img src="https://img.shields.io/badge/GitHub-Hery-black?logo=github" /></a>
-<a href="https://blog.csdn.net/qq_52227892"><img src="https://img.shields.io/badge/CSDN-原首-red" /></a>
-<img href="mailto:508816739@qq.com" src="https://img.shields.io/badge/508816739@qq.com-0A74DA?logo=qq&logoColor=white" />
-</p>
-
----
-
-> "Keep learning and coding. Great things take time."
-
+> "Keep learning, keep building, and keep exploring."
