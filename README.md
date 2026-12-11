@@ -17,8 +17,6 @@
 
 <br/><br/><br/>
 <img src="https://ghfast.top/https://raw.githubusercontent.com/He-ry/He-ry/main/gif/keyword.gif" width="360" />
-
-    </td>
   </tr>
 </table>
 
