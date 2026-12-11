@@ -25,7 +25,7 @@
 ## ⚙️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,mysql,redis,elasticsearch,kafka,vue,maven,linux,docker,kubernetes,git,vim,nginx"/>
+  <img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,mysql,redis,elasticsearch,kafka,vue,linux,docker,kubernetes,git,vim,nginx"/>
 </p>
 
 <p align="center">
